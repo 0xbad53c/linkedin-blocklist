@@ -1,6 +1,9 @@
-*.linkedin.com
-*.licdn.com
-linkedin.com
-www.linkedin.com
-static-exp2.licdn.com
-platform.linkedin.com
+0.0.0.0 linkedin.com
+0.0.0.0 licdn.com
+0.0.0.0 www.linkedin.com
+0.0.0.0 www2.linkedin.com
+0.0.0.0 static-exp2.licdn.com
+0.0.0.0 platform.linkedin.com
+0.0.0.0 media.licdn.com
+0.0.0.0 static.licdn.com
+0.0.0.0 snap.licdn.com
